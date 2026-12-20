@@ -1,0 +1,9 @@
+# Each entry is one experiment: a model version run on a league and period.
+experiments:
+  - id: poisson_v1_premier_league
+    model: poisson
+    version: v1_basic
+    league: premier_league
+    train_start: 2019-20
+    backtest_season: 2025-26
+    params: {}

@@ -1,0 +1,33 @@
+leagues:
+  premier_league:
+    country: England
+    football_data_code: E0
+  la_liga:
+    country: Spain
+    football_data_code: SP1
+  serie_a:
+    country: Italy
+    football_data_code: I1
+  bundesliga:
+    country: Germany
+    football_data_code: D1
+  ligue_1:
+    country: France
+    football_data_code: F1
+  eredivisie:
+    country: Netherlands
+    football_data_code: N1
+  primeira_liga:
+    country: Portugal
+    football_data_code: P1
+
+# Teams selected for the study (about five per league). Fill in with
+# football-data.co.uk spellings.
+teams:
+  premier_league: []
+  la_liga: []
+  serie_a: []
+  bundesliga: []
+  ligue_1: []
+  eredivisie: []
+  primeira_liga: []

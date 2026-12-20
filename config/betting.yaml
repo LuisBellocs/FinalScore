@@ -1,0 +1,5 @@
+initial_bank: 1000
+stake_rule: flat        # flat | fractional_kelly
+flat_stake: 10
+kelly_fraction: 0.25
+min_expected_value: 0.05
